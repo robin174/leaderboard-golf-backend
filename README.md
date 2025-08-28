@@ -8,13 +8,17 @@ A Node.js backend API that connects to Airtable to calculate and serve golf leag
 
 - Connects to Airtable to fetch raw golf scores
 - Calculates:
-  - Total rounds played
-  - Average score
-  - GOAT points (based on average score × 100)
-  - Qualification status (minimum 3 rounds)
-  - Allocated shots (based on GOAT points delta)
-  - October round score and adjusted final score
-  - Gap to lowest qualified player's GOAT points
+  - Total number of rounds recorded
+  - Total score recorded
+  - Average score of rounds
+  - Qualification status (minimum 3 rounds) 
+  - Total GOAT points allocated (based on average score × 100, if qualified)
+  - Summary of each round recorded (month and score)
+  - Summary of October round recorded
+  - finalScoreRaw (to finalise)
+  - goatGapToLeader (to finalise)
+  - allocatedShots (to finalise)
+  - finalScoreAdsjusted (to finalise)
 - Conditional sorting (October round results come first if present)
 - Clean JSON API structure ready for frontend consumption
 
