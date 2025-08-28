@@ -22,18 +22,24 @@ A Node.js backend API that connects to Airtable to calculate and serve golf leag
 
 ## 📁 Project Structure
 
+```
 golf-api/
 ├── routes/
-│   └── leaderboard.js          # API route
+│   └── leaderboard.js          # Express route for leaderboard
+│
 ├── services/
-│   ├── airtableService.js      # Airtable integration
-│   └── scoreCalculator.js      # Core calculation logic
+│   ├── airtableService.js      # Fetch + parse Airtable data
+│   └── scoreCalculator.js      # Business logic (scores, goat points, etc.)
+│
 ├── utils/
-│   └── helpers.js              # Allocated shots logic
-├── .env                        # Airtable keys (not committed)
-├── .gitignore
-├── package.json
+│   └── helpers.js              # calculateStartingPoints, small utils
+│
+├── .env                        # Airtable keys (ignored)
+├── .gitignore                  # Ignore node_modules, .env, etc.
+├── package.json                # npm dependencies and scripts
+├── README.md                   # Documentation
 └── server.js                   # Express server entry point
+```
 
 ---
 
